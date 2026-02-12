@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎮 Agent Command Center</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="header">
+    <h1>🎮 AGENT COMMAND CENTER</h1>
+    <div class="status-bar">
+      <span id="connection-status" class="status-dot"></span>
+      <span id="last-update">Connecting...</span>
+    </div>
+  </div>
+  
+  <div class="arena" id="arena">
+    <!-- Agents will be spawned here -->
+    <div class="ground"></div>
+  </div>
+  
+  <div class="stats-panel" id="stats-panel">
+    <h3>📊 SYSTEM STATS</h3>
+    <div id="stats-content">Loading...</div>
+  </div>
+  
+  <div class="agent-details" id="agent-details">
+    <h3>🔍 AGENT DETAILS</h3>
+    <div id="details-content">Click an agent to see details</div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
